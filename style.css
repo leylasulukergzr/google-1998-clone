@@ -1,0 +1,31 @@
+/* Temel Yazı Tipi */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* Linklerin Görünümü */
+a {
+    color: #0000ff; /* Klasik mavi link rengi */
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #551a8b; /* Tıklanmış link moru */
+}
+
+/* Butonlar ve Girdi Alanları */
+input[type="text"] {
+    margin-bottom: 5px;
+}
+
+input[type="submit"] {
+    margin-top: 5px;
+}
+
+/* Yazı Boyutları */
+font {
+    line-height: 1.5;
+}
